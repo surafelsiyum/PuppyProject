@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.bg{
+    background-color:blue;
+    width: 100%;
+    color:yellow;
+    text-align: center;
+}
+/* section 1 */
+.section1 p{
+    margin: 3%;
+}
+.image1{
+    background-image: url(../images/puppy-1.jpg);
+}
+.image2{
+    background-image: url(../images/puppy-2.jpg);
+}
+.all-in-one{
+    height: 310px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 308px;
+    margin: 3px auto;
+}
+/* ---------------------- */
+/* Media query 1 */
+/* ----f------------------ */
+/* ---------------------- */ 
+@media(min-width:720px){
+    .section1{
+        display: flex;
+    }
+    .para2{
+        display: none;
+    }
+    .container{
+        display: flex;
+        
+    }
+    .container{
+        margin: 0 auto;
+        width: 630px;
+    } 
+    .image2{
+        background-image: url(../images/cat1.jpg);
+    }
+}
+
+/* ------------=====---------- */
+/* Media query 2 */
+/* ----------=====------------ */
+@media(min-width:992px){
+    .para2{
+        display: block;
+    }
+    .section1 p{
+        background-color: green;
+        color: white;
+    }
+    .section1{
+        width: 980px;
+        margin: 0 auto;
+    }
+    .container{
+        width:100%;
+    }
+}

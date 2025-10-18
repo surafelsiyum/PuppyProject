@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+}
+img{
+    width: 100%;
+}
+.banner img{
+    width: 100%;
+}
+
+
+.puppy-wrapper{
+    padding: 0 5%;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+}
+/* header */
+header{
+    text-align: center;
+    padding:27px 0;
+    color:white;
+    width: 100%;
+    background-color: #195774;
+    font-size: 20px;
+}
+/* section1 */
+/* .puppy-wrapper{
+    width: 100%;
+} */
+.puppy-wrapper img{
+    width: 100%;
+}
+/* section2 */
+.additional-puppy h2{
+    text-align: center;
+    font-size: 40px;
+    margin: 0 auto;
+}
+/* footer */
+footer{
+    background-color: #195774;
+    margin-top: 94px;
+    padding:50px 0 100px;
+    color:beige !important;
+    text-align: center;
+    font-size:30px;
+    font-weight: 300;
+}
+.puppy-missing{  
+    display: none;
+}
+@media(min-width:992px){
+    .wrapper .puppy-wrapper{ 
+        width: 980px;
+        text-align: center;
+        display: flex;
+        text-align: center;
+        margin: 50px auto; 
+    }
+    
+    .puppy ,.puppy-missing ,.puppy {
+        width: 33%;
+        }
+    .puppy img,.puppy-missing img,.puppy img{
+            width: 100%;
+        }
+    .puppy-missing{
+        background-color: #EE4D65;
+        font-size: 52px;
+        padding: 50px 65px 33px;
+        text-align: center;
+        margin:0 1% 4px;
+        display: block;
+    }
+    /* section2 */
+    .additional-puppy .puppy-wrapper .more-puppy{
+        display: flex;
+        text-align: center;
+        margin: 0 auto;
+        width: 980px;
+        justify-content: space-between;
+
+    }
+    .additional-puppy .last-puppy,.last-puppy{
+        width:49%; 
+    }
+    .last-puppy img,.last-puppy img{
+        width: 100%;
+    }
+    .additional-puppy .puppy-wrapper{
+        margin: 0 auto;
+}
+
+}
